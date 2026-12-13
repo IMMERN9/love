@@ -1,0 +1,66 @@
+body {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    font-family: "Playpen Sans", cursive;
+    font-optical-sizing: auto;
+    font-weight:<weight>;
+    font-style:normal;
+}
+#yazumi{
+    font-family: "Parisienne", cursive;
+    font-weight: 1000;
+    font-size: 50px;
+    font-style: normal;
+}
+.contador {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.contador div {
+    border: 1px solid #454343;
+    padding: 15px 5px;
+    background-color:#383838;
+    border-radius: 10px;
+}
+
+
+.contador b {
+    display: block;
+    font-size: 32px;
+}
+.modal-content{
+    color: black;
+    background-color:burlywood;
+}
+.modal-footer button{
+    background-color:#CFA470;
+    border-color:darkgoldenrod;
+}
+
+.modal-footer button:hover{
+    background-color:bisque;
+    border-color:burlywood;
+    color: black;
+}
+
+
+
+.imagenes-nosotros img{
+    display: block;
+    width: 90vw;
+    margin: 15px auto 0 auto;
+    border-radius: 10px ;    
+}
+.d7 {
+    color: purple;
+}
+
+.d8 {
+    color: blue;
+}
